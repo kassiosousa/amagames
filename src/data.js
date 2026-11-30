@@ -71,3 +71,58 @@ export const board = [
 
 // Os dados do mapeamento (faturamento e indicadores por ano) não ficam aqui: vêm da planilha
 // dados/levantamento-mapeamento-ecossistema.xlsx (gerada em src/mapping.json por `npm run mapping`).
+
+// Regras do grupo de WhatsApp (spec 008). Texto enviado pela associação.
+export const groupRules = {
+  rules: [
+    {
+      title: 'Foco no desenvolvimento de jogos',
+      items: [
+        'O grupo é para conversas sobre desenvolvimento de jogos: dúvidas, experiências, ferramentas, projetos, novidades e temas relacionados.',
+        'Não é permitido compartilhar mensagens sem nenhuma relação com a temática do grupo, como correntes, propagandas, spam e notícias sem credibilidade.',
+        'Conteúdos que tangenciam o tema são bem-vindos com bom senso. Em caso de dúvida, consulte a moderação antes de enviar.',
+      ],
+    },
+    {
+      title: 'Política e religião',
+      items: [
+        'Discussões de política e religião só são adequadas quando diretamente ligadas ao contexto do grupo e feitas com respeito.',
+        'Fora desse contexto, evite esse tipo de assunto, pois pode gerar conflitos que não agregam à comunidade.',
+      ],
+    },
+    {
+      title: 'Proibido conteúdo adulto',
+      items: [
+        'Não serão permitidas mensagens de conteúdo adulto em nenhuma hipótese.',
+        'Isso inclui nudez, pornografia, conteúdo sexual explícito, links, imagens, vídeos, áudios ou convites para materiais/grupos de teor adulto.',
+        'A regra vale também para “piadas”, insinuações explícitas ou compartilhamentos pontuais.',
+      ],
+    },
+    {
+      title: 'Sem flood ou spam',
+      items: [
+        'Não é permitido “flood” de nenhum tipo, incluindo mensagens repetidas em excesso.',
+        'Evite exagerar no uso de emojis e figurinhas.',
+        'Figurinhas são permitidas, mas sempre com moderação.',
+      ],
+    },
+    {
+      title: 'Respeito sempre',
+      items: [
+        'Mantenha o respeito em todas as conversas.',
+        'Não são permitidos ofensas, comentários preconceituosos, discriminatórios, assédio ou qualquer forma de desrespeito.',
+      ],
+    },
+    {
+      title: 'Moderação e desconforto',
+      items: [
+        'Se qualquer participante se sentir desconfortável, pode entrar em contato com a moderação.',
+        'A moderação está disponível para ajudar e poderá advertir, remover mensagens ou tomar medidas em casos graves ou reincidentes.',
+      ],
+    },
+  ],
+  closing: [
+    'Ao participar do grupo, você concorda com estas regras.',
+    'Dúvidas? Fale com a diretoria. 🙂',
+  ],
+}
