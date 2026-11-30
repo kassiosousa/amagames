@@ -9,6 +9,7 @@ import Projetos from './pages/Projetos.jsx'
 import Mapeamento from './pages/Mapeamento.jsx'
 import Imprensa from './pages/Imprensa.jsx'
 import Diretoria from './pages/Diretoria.jsx'
+import RegrasGrupo from './pages/RegrasGrupo.jsx'
 
 function ScrollManager() {
   const { pathname, state } = useLocation()
@@ -35,6 +36,7 @@ export default function App() {
           <Route path="/projetos" element={<Projetos />} />
           <Route path="/mapeamento" element={<Mapeamento />} />
           <Route path="/imprensa" element={<Imprensa />} />
+          <Route path="/regras-grupo-whatsapp" element={<RegrasGrupo />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
